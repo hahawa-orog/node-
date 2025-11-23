@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.bootcss.com/axios/0.19.0/axios.js"></script>
+
+</head>
+<body>
+    <button class="btn">sadf</button>
+
+    <script>
+        
+        let btn=document.querySelector('button')
+        btn.addEventListener('click',()=>{
+            // axios.get('http://localhost:9000/home').then((data)=>{
+            //     console.log(data);
+            // })
+            axios({method:'get',url:'http://localhost:9000/home'}).then((data)=>{
+                console.log(data);
+            })
+        })
+    </script>
+</body>
+</html>

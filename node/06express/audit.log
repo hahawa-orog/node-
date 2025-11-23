@@ -1,0 +1,16 @@
+/home--GET--::ffff:127.0.0.1
+/.well-known/appspecific/com.chrome.devtools.json--GET--::ffff:127.0.0.1
+/home--GET--::ffff:127.0.0.1---[object Object]
+/.well-known/appspecific/com.chrome.devtools.json--GET--::ffff:127.0.0.1---[object Object]
+/.well-known/appspecific/com.chrome.devtools.json--GET--::ffff:127.0.0.1---[object Object]
+/.well-known/appspecific/com.chrome.devtools.json--GET--::ffff:127.0.0.1---[object Object]
+/home--GET--::ffff:127.0.0.1---[object Object]
+/.well-known/appspecific/com.chrome.devtools.json--GET--::ffff:127.0.0.1---[object Object]
+/home--GET--::ffff:127.0.0.1---{"name":"55"}
+/.well-known/appspecific/com.chrome.devtools.json--GET--::ffff:127.0.0.1---{}
+/home--GET--::ffff:127.0.0.1---{"name":"55"}
+/.well-known/appspecific/com.chrome.devtools.json--GET--::ffff:127.0.0.1---{}
+/home--GET--::ffff:127.0.0.1---{"name":"33"}
+/.well-known/appspecific/com.chrome.devtools.json--GET--::ffff:127.0.0.1---{}
+/login--GET--::ffff:127.0.0.1---{"code":"555"}
+/.well-known/appspecific/com.chrome.devtools.json--GET--::ffff:127.0.0.1---{}

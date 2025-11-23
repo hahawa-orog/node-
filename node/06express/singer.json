@@ -1,0 +1,36 @@
+{
+    "singer":[{
+        "singer_name":"周杰伦1",
+        "other_name":"Jay Zhou1",
+        "id":1
+    },{
+        "singer_name":"周杰伦2",
+        "other_name":"Jay Zhou2",
+    
+        "id":2
+    },{
+        "singer_name":"周杰伦3",
+        "other_name":"Jay Zhou3",
+        "id":3
+    },{
+        "singer_name":"周杰伦4",
+        "other_name":"Jay Zhou4",
+        "id":4
+    },{
+        "singer_name":"周杰伦5",
+        "other_name":"Jay Zhou5",
+        "id":5
+    },{
+        "singer_name":"周杰伦6",
+        "other_name":"Jay Zhou6",
+        "id":8
+    },{
+        "singer_name":"周杰伦7",
+        "other_name":"Jay Zhou7",
+        "id":6
+    },{
+        "singer_name":"周杰伦8",
+        "other_name":"Jay Zhou8",
+        "id":7
+    }]
+}

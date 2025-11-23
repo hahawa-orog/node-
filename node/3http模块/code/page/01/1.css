@@ -1,0 +1,11 @@
+p{
+    width: 500px;
+    height: 30px;
+    /* font-size: 30px; */
+    background-color: yellow;
+}
+/* 注释，当有中文时会乱码，所以需要设置请求头 */
+button{
+    width: 80px;
+    height: 30px;
+}
